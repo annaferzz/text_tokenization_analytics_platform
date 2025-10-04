@@ -1,0 +1,13 @@
+vedomosti_news_corpus_cleaned_normalized.jsonl
+vedomosti_news_corpus_cleaned.jsonl
+vedomosti_news_corpus.jsonl
+training_corpus.txt
+.venv
+__pycache__
+.env
+.idea
+.ipynb_checkpoints
+abbreviations.json
+upload_to_hf_hub.py
+models
+model_cards
